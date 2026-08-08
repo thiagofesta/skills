@@ -37,5 +37,6 @@ These skills were created and maintained by their respective authors:
 - **[mattpocock/skills](https://github.com/mattpocock/skills)** — by [Matt Pocock](https://github.com/mattpocock)
 - **[cursor/plugins](https://github.com/cursor/plugins)** — by the [Cursor](https://github.com/cursor) team
 - **[BuilderIO/skills](https://github.com/BuilderIO/skills)** — by the [Builder.io](https://github.com/BuilderIO) team
+- **[juliusbrussee/caveman](https://github.com/juliusbrussee/caveman)** — by [Julius Brussee](https://github.com/juliusbrussee)
 
 Many thanks to these authors for sharing their work with the community.
