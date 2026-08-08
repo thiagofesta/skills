@@ -16,6 +16,7 @@ Each skill below was forked from the linked source at install time. The "Modifie
 
 | Skill | Description | Source | Modified |
 |---|---|---|---|
+| [caveman](skills/caveman/SKILL.md) | Ultra-compressed communication mode — cuts output tokens ~65% while keeping full technical accuracy | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | No |
 | [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) | Shared vocabulary for designing deep modules | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
 | [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | Build and sharpen a project's domain model | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
 | [efficient-fable](https://github.com/BuilderIO/skills/blob/main/skills/efficient-fable/SKILL.md) | Orchestrate Claude Fable while delegating token-heavy work to cheaper subagents | [BuilderIO/skills](https://github.com/BuilderIO/skills) | No |
