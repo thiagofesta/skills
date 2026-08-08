@@ -2,6 +2,14 @@
 
 A collection of Claude Code skills, installed from the community.
 
+## Installing
+
+Installs every skill in this repo globally:
+
+```bash
+npx skills@latest add thiagofesta/skills --skill '*' -g
+```
+
 ## Installed skills
 
 Each skill below was forked from the linked source at install time. The "Modified" column shows whether it has since been changed locally — the source link points at the original, not necessarily what's in this repo now.
@@ -10,6 +18,8 @@ Each skill below was forked from the linked source at install time. The "Modifie
 |---|---|---|---|
 | [codebase-design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md) | Shared vocabulary for designing deep modules | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
 | [domain-modeling](https://github.com/mattpocock/skills/blob/main/skills/engineering/domain-modeling/SKILL.md) | Build and sharpen a project's domain model | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
+| [efficient-fable](https://github.com/BuilderIO/skills/blob/main/skills/efficient-fable/SKILL.md) | Orchestrate Claude Fable while delegating token-heavy work to cheaper subagents | [BuilderIO/skills](https://github.com/BuilderIO/skills) | No |
+| [efficient-frontier](https://github.com/BuilderIO/skills/blob/main/skills/efficient-frontier/SKILL.md) | Apply the same orchestration pattern to any high-cost frontier model | [BuilderIO/skills](https://github.com/BuilderIO/skills) | No |
 | [fix-merge-conflicts](https://github.com/cursor/plugins/blob/main/cursor-team-kit/skills/fix-merge-conflicts/SKILL.md) | Resolve merge conflicts non-interactively, validate build and tests | [cursor/plugins](https://github.com/cursor/plugins) | No |
 | [grill-me](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
 | [grill-with-docs](https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-docs/SKILL.md) | Grilling backed by documentation lookups | [mattpocock/skills](https://github.com/mattpocock/skills) | No |
@@ -25,5 +35,6 @@ These skills were created and maintained by their respective authors:
 
 - **[mattpocock/skills](https://github.com/mattpocock/skills)** — by [Matt Pocock](https://github.com/mattpocock)
 - **[cursor/plugins](https://github.com/cursor/plugins)** — by the [Cursor](https://github.com/cursor) team
+- **[BuilderIO/skills](https://github.com/BuilderIO/skills)** — by the [Builder.io](https://github.com/BuilderIO) team
 
 Many thanks to these authors for sharing their work with the community.
